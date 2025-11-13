@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">SideBarApp</string>
+    <string name="navigation_drawer_open">Otwórz menu</string>
+    <string name="navigation_drawer_close">Zamknij menu</string>
+    <string name="pierwszy">Pierwszy</string>
+    <string name="drugi">Drugi</string>
+    <string name="trzeci">Trzeci</string>
+</resources>
